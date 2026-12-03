@@ -208,21 +208,3 @@ sudo systemctl disable --now hackathon
 sudo cp /etc/caddy/Caddyfile.bak /etc/caddy/Caddyfile && sudo systemctl reload caddy
 systemctl is-active caddy                              # Caddy 정상 확인
 ```
-
-## 제출 전 체크리스트 (공식 가이드 기준)
-
-- [ ] `pytest` 통과, `/health` 가 `{"status":"ok"}`
-- [ ] 리허설 후 `POST /api/v1/admin/reset` 으로 데모 데이터 초기화
-- [ ] `.env` 가 `git status` 에 안 보이고, 커밋 기록에도 키가 없음
-- [ ] `demo/` 에 백업 스크린샷 또는 90초 녹화
-- [ ] 아래 팀 섹션 작성: 문제·사용자·AI 흐름·데모 흐름, 리스크 5줄, 비용 메모
-- [ ] 발표 화면에 키·`.env`·OpenAI 대시보드 탭이 보이지 않음
-- [ ] 발표 10분 전: 반복 호출 스크립트 종료, 시연 URL 한 번 호출해 확인
-
-## 팀 프로젝트 (해커톤 당일 작성)
-
-- **문제 / 사용자**:
-- **AI 흐름 (OpenAI 사용)**:
-- **데모 흐름**:
-- **리스크**: 프롬프트 인젝션 / 환각 / 개인정보 / 비용 / 대응 담당
-- **비용 메모**: 사용한 모델(`OPENAI_MODEL`)과 대략적인 토큰 사용량
